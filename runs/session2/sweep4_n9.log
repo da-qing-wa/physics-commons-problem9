@@ -1,0 +1,72 @@
+== w=0 kill=none
+|Y|=24 w=0 kill=none: |proj|=24 cand=72 symmetries=17 (0s)
+BEST 120
+== w=0 kill=0
+|Y|=24 w=0 kill=0: |proj|=16 cand=48 symmetries=17 (0s)
+BEST 120
+== w=0 kill=1
+|Y|=24 w=0 kill=1: |proj|=16 cand=48 symmetries=17 (0s)
+BEST 120
+== w=0 kill=2
+|Y|=24 w=0 kill=2: |proj|=16 cand=48 symmetries=17 (0s)
+BEST 120
+== w=1 kill=none
+|Y|=24 w=1 kill=none: |proj|=24 cand=72 symmetries=17 (0s)
+BEST 120
+== w=1 kill=0
+|Y|=24 w=1 kill=0: |proj|=16 cand=48 symmetries=17 (0s)
+BEST 120
+== w=1 kill=1
+|Y|=24 w=1 kill=1: |proj|=16 cand=48 symmetries=17 (0s)
+BEST 120
+== w=1 kill=2
+|Y|=24 w=1 kill=2: |proj|=16 cand=48 symmetries=17 (0s)
+BEST 120
+== w=2 kill=none
+|Y|=24 w=2 kill=none: |proj|=24 cand=72 symmetries=17 (0s)
+BEST 120
+== w=2 kill=0
+|Y|=24 w=2 kill=0: |proj|=16 cand=48 symmetries=17 (0s)
+BEST 120
+== w=2 kill=1
+|Y|=24 w=2 kill=1: |proj|=16 cand=48 symmetries=17 (0s)
+BEST 120
+== w=2 kill=2
+|Y|=24 w=2 kill=2: |proj|=16 cand=48 symmetries=17 (0s)
+BEST 120
+== w=3 kill=none
+|Y|=24 w=3 kill=none: |proj|=24 cand=72 symmetries=17 (0s)
+BEST 120
+== w=3 kill=0
+|Y|=24 w=3 kill=0: |proj|=16 cand=48 symmetries=17 (0s)
+BEST 120
+== w=3 kill=1
+|Y|=24 w=3 kill=1: |proj|=16 cand=48 symmetries=17 (0s)
+BEST 120
+== w=3 kill=2
+|Y|=24 w=3 kill=2: |proj|=16 cand=48 symmetries=17 (0s)
+BEST 120
+== w=4 kill=none
+|Y|=24 w=4 kill=none: |proj|=24 cand=72 symmetries=11 (0s)
+BEST 120
+== w=4 kill=0
+|Y|=24 w=4 kill=0: |proj|=16 cand=48 symmetries=11 (0s)
+BEST 120
+== w=4 kill=1
+|Y|=24 w=4 kill=1: |proj|=16 cand=48 symmetries=11 (0s)
+BEST 120
+== w=4 kill=2
+|Y|=24 w=4 kill=2: |proj|=16 cand=48 symmetries=11 (0s)
+BEST 120
+== w=5 kill=none
+|Y|=24 w=5 kill=none: |proj|=24 cand=72 symmetries=11 (0s)
+BEST 144
+== w=5 kill=0
+|Y|=24 w=5 kill=0: |proj|=18 cand=54 symmetries=11 (0s)
+BEST 168
+== w=5 kill=1
+|Y|=24 w=5 kill=1: |proj|=15 cand=45 symmetries=11 (0s)
+BEST 144
+== w=5 kill=2
+|Y|=24 w=5 kill=2: |proj|=15 cand=45 symmetries=11 (0s)
+BEST 144

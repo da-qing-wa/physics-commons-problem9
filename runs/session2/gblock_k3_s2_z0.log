@@ -1,0 +1,3 @@
+k=3 block=8 smin=2 blockpts=465 nz=0 n=8 cand=465
+{'orbits': 129, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 1800.0453715324402, 'bound': 33.0}
+size=69 err=7.1e-15 gamma=0.38178

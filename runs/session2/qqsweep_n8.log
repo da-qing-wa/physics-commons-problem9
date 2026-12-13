@@ -1,0 +1,28 @@
+qq_nz0_s0_tA {'orbits': 48, 'status': 0, 'msg': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 't': 16.059690713882446, 'bound': 116.99999999999977}
+  size=117 err=3.2e-15 gamma=0.42940
+qq_nz0_s1_tA {'orbits': 10, 'status': 0, 'msg': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 't': 0.0071485042572021484, 'bound': 189.0}
+  size=189 err=9.7e-15 gamma=0.47264
+qq_nz0_s0_tAB22222222 {'orbits': 48, 'status': 0, 'msg': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 't': 31.705177307128906, 'bound': 68.99999999984279}
+  size=69 err=4.4e-15 gamma=0.38178
+qq_nz0_s1_tAB22222222 {'orbits': 26, 'status': 0, 'msg': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 't': 0.1026003360748291, 'bound': 69.0}
+  size=69 err=2.7e-15 gamma=0.38178
+qq_nz0_s0_tAB11111111 {'orbits': 48, 'status': 0, 'msg': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 't': 25.523878574371338, 'bound': 68.99999999983758}
+  size=69 err=2.8e-15 gamma=0.38178
+qq_nz0_s1_tAB11111111 {'orbits': 26, 'status': 0, 'msg': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 't': 0.23871517181396484, 'bound': 69.0}
+  size=69 err=3.0e-15 gamma=0.38178
+qq_nz0_s0_tAB22220000 {'orbits': 48, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 150.01267051696777, 'bound': 87.0}
+  size=99 err=2.6e-15 gamma=0.41433
+qq_nz0_s1_tAB22220000 {'orbits': 10, 'status': 0, 'msg': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 't': 0.008172988891601562, 'bound': 152.99999999999991}
+  size=153 err=3.8e-15 gamma=0.45359
+qq_nz0_s0_tAB00002222 {'orbits': 48, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 150.0120255947113, 'bound': 87.00000000001218}
+  size=99 err=3.1e-15 gamma=0.41433
+qq_nz0_s1_tAB00002222 {'orbits': 10, 'status': 0, 'msg': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 't': 0.008087635040283203, 'bound': 152.99999999999991}
+  size=153 err=3.8e-15 gamma=0.45359
+qq_nz0_s0_tAB22221111 {'orbits': 48, 'status': 0, 'msg': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 't': 19.681159496307373, 'bound': 116.99999999941431}
+  size=117 err=2.6e-15 gamma=0.42940
+qq_nz0_s1_tAB22221111 {'orbits': 12, 'status': 0, 'msg': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 't': 0.02388286590576172, 'bound': 188.99999999999952}
+  size=189 err=7.6e-15 gamma=0.47264
+qq_nz0_s0_tAB00000000 {'orbits': 54, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 150.01289534568787, 'bound': 75.0}
+  size=117 err=9.9e-15 gamma=0.42940
+qq_nz0_s1_tAB00000000 {'orbits': 30, 'status': 0, 'msg': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 't': 7.685422897338867, 'bound': 116.99999999990762}
+  size=117 err=9.0e-15 gamma=0.42940

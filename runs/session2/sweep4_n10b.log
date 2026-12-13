@@ -1,0 +1,7 @@
+== w=0 kill=none
+|Y|=45 w=0 kill=none: |proj|=45 cand=135 symmetries=53 (0s)
+BEST 225
+== w=0 kill=0
+|Y|=45 w=0 kill=0: |proj|=30 cand=90 symmetries=53 (0s)
+BEST 225
+== w=0 kill=1

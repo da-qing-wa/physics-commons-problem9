@@ -1,0 +1,36 @@
+b=1 nz=3 n=7 cand=567 bperm=none tw=t2222200 orbits=108
+q3_b1_nz3_none_t2222200 {'orbits': 108, 'status': 0, 'msg': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 't': 161.98030304908752, 'bound': 44.99999999999979}
+  size=45 err=7.5e-15 gamma=0.39228
+b=1 nz=3 n=7 cand=567 bperm=none tw=t2222220 orbits=108
+q3_b1_nz3_none_t2222220 {'orbits': 108, 'status': 0, 'msg': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 't': 77.65562343597412, 'bound': 44.999999999997826}
+  size=45 err=7.7e-15 gamma=0.39228
+b=1 nz=3 n=7 cand=567 bperm=none tw=t2222222 orbits=108
+q3_b1_nz3_none_t2222222 {'orbits': 108, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 300.0202639102936, 'bound': 33.0}
+  size=45 err=5.0e-15 gamma=0.39228
+b=1 nz=3 n=7 cand=567 bperm=none tw=t2222000 orbits=108
+q3_b1_nz3_none_t2222000 {'orbits': 108, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 300.014360666275, 'bound': 54.0}
+  size=72 err=3.1e-15 gamma=0.44071
+b=1 nz=3 n=7 cand=567 bperm=none tw=t2222202 orbits=108
+q3_b1_nz3_none_t2222202 {'orbits': 108, 'status': 0, 'msg': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 't': 92.48129606246948, 'bound': 45.0}
+  size=45 err=2.4e-15 gamma=0.39228
+b=1 nz=3 n=7 cand=567 bperm=none tw=t2222210 orbits=108
+q3_b1_nz3_none_t2222210 {'orbits': 108, 'status': 0, 'msg': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 't': 102.83901739120483, 'bound': 44.99999999999995}
+  size=45 err=3.6e-15 gamma=0.39228
+b=1 nz=4 n=8 cand=1701 bperm=none tw=t22222000 orbits=324
+q3_b1_nz4_none_t22222000 {'orbits': 324, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 600.0331768989563, 'bound': 42.0}
+  size=96 err=4.1e-15 gamma=0.41156
+b=1 nz=4 n=8 cand=1701 bperm=none tw=t22222200 orbits=324
+q3_b1_nz4_none_t22222200 {'orbits': 324, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 600.0353558063507, 'bound': 42.0}
+  size=93 err=3.3e-15 gamma=0.40870
+b=1 nz=4 n=8 cand=1701 bperm=none tw=t22222220 orbits=324
+q3_b1_nz4_none_t22222220 {'orbits': 324, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 600.0377199649811, 'bound': 27.0}
+  size=96 err=4.1e-15 gamma=0.41156
+b=1 nz=4 n=8 cand=1701 bperm=none tw=t22222222 orbits=324
+q3_b1_nz4_none_t22222222 {'orbits': 324, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 600.0445954799652, 'bound': 18.000000000000068}
+  size=90 err=3.9e-15 gamma=0.40574
+b=1 nz=4 n=8 cand=1701 bperm=none tw=t22222100 orbits=324
+q3_b1_nz4_none_t22222100 {'orbits': 324, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 600.0510423183441, 'bound': 36.0}
+  size=111 err=3.9e-15 gamma=0.42465
+b=1 nz=4 n=8 cand=1701 bperm=none tw=t22222020 orbits=324
+q3_b1_nz4_none_t22222020 {'orbits': 324, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 600.0387797355652, 'bound': 33.0}
+  size=93 err=4.4e-15 gamma=0.40870

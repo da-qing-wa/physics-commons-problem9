@@ -1,0 +1,8 @@
+qq_nz2_s1_tAB2222222200 {'orbits': 234, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 600.0946831703186, 'bound': 96.0}
+  size=231 err=8.2e-15 gamma=0.39259
+qq_nz2_s0_tAB2222222200 {'orbits': 432, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 600.1831741333008, 'bound': 66.0}
+  size=324 err=7.3e-15 gamma=0.41699
+qq_nz2_s1_tAB2222222220 {'orbits': 234, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 600.0930163860321, 'bound': 105.00000000000004}
+  size=261 err=4.7e-15 gamma=0.40140
+qq_nz2_s0_tAB2222222220 {'orbits': 432, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 600.2131695747375, 'bound': 42.0}
+  size=333 err=1.3e-14 gamma=0.41897

@@ -1,0 +1,1 @@
+spec=['Q', 'Z', 'Z'] n=6 cand=189 {'orbits': 108, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)', 't': 1800.0362977981567, 'bound': None}

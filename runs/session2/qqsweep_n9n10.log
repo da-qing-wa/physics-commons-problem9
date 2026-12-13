@@ -1,0 +1,4 @@
+qq_nz1_s1_tAB222222222 {'orbits': 78, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 600.0285997390747, 'bound': 111.0}
+  size=138 err=4.2e-15 gamma=0.39492
+qq_nz1_s0_tAB222222222 {'orbits': 144, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 600.0319080352783, 'bound': 84.00000000000183}
+  size=144 err=6.7e-15 gamma=0.39833

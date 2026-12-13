@@ -1,0 +1,3 @@
+b=3 nz=0 n=12 cand=9261 bperm=S tw=t222222222222 orbits=124
+q3_b3_nz0_S_t222222222222 {'orbits': 124, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 3600.24329161644, 'bound': 516.0}
+  size=873 err=7.5e-15 gamma=0.40708

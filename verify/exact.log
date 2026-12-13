@@ -1,0 +1,3 @@
+m=14 states=45 exact verify: True  (1.2s)
+m=16 states=69 exact verify: True  (9.5s)
+m=18 states=120 exact verify: True  (113.0s)

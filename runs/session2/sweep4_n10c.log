@@ -1,0 +1,13 @@
+== c45002 w=0 kill=none
+|Y|=45 w=0 kill=none: |proj|=45 cand=135 symmetries=5 (0s)
+BEST 225
+== c45002 w=0 kill=0
+|Y|=45 w=0 kill=0: |proj|=30 cand=90 symmetries=5 (0s)
+BEST 225
+== c45002 w=0 kill=1
+|Y|=45 w=0 kill=1: |proj|=30 cand=90 symmetries=5 (0s)
+BEST 225
+== c45002 w=0 kill=2
+|Y|=45 w=0 kill=2: |proj|=30 cand=90 symmetries=5 (0s)
+BEST 225
+== c45002 w=4 kill=none

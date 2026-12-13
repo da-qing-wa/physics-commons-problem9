@@ -1,0 +1,4 @@
+  sym=((1, 2, 0, 3, 4), (1, 1, 1, 0, 1), 1): status=1 bound=None t=240s
+  no M0
+  sym=((1, 2, 0, 3, 4), (2, 2, 2, 2, 0), 2): status=1 bound=None t=240s
+  no M0

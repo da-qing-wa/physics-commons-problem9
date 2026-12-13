@@ -1,0 +1,11 @@
+t=(2, 0) d=1: |M0|=6 |Y|=9 -> n=6 size=45 err=5e-15 status=1 bound=32.0 (20s)
+t=(2, 0) d=2: |M0|=3 |Y|=6 -> n=6 size=24 err=2e-15 status=0 bound=23.999999999998863 (5s)
+t=(2, 2) d=1: |M0|=4 |Y|=6 -> n=6 size=30 err=2e-15 status=1 bound=28.0 (20s)
+t=(2, 2) d=2: |M0|=4 |Y|=7 -> n=6 size=31 err=2e-15 status=1 bound=23.0 (20s)
+t=(1, 0) d=1: |M0|=3 |Y|=6 -> n=6 size=24 err=2e-15 status=0 bound=23.999999999997044 (5s)
+t=(1, 0) d=2: |M0|=6 |Y|=9 -> n=6 size=45 err=8e-15 status=1 bound=32.0 (20s)
+t=(1, 2) d=1: |M0|=4 |Y|=8 -> n=6 size=32 err=3e-15 status=1 bound=20.0 (20s)
+t=(1, 2) d=2: |M0|=4 |Y|=8 -> n=6 size=32 err=2e-15 status=1 bound=20.0 (20s)
+t=(1, 1) d=1: |M0|=4 |Y|=6 -> n=6 size=30 err=3e-15 status=1 bound=23.0 (20s)
+t=(1, 1) d=2: |M0|=4 |Y|=6 -> n=6 size=30 err=1e-14 status=1 bound=28.0 (20s)
+BEST 24

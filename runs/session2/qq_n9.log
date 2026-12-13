@@ -1,0 +1,6 @@
+qq_nz1_s1_tAB222222220 {'orbits': 78, 'status': 0, 'msg': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 't': 124.99360823631287, 'bound': 119.99999999992768}
+  size=120 err=4.7e-15 gamma=0.38372
+qq_nz1_s0_tAB222222220 {'orbits': 144, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 600.0333964824677, 'bound': 93.0}
+  size=132 err=4.5e-15 gamma=0.39136
+qq_nz1_s1_tAB222222221 {'orbits': 78, 'status': 1, 'msg': 'Time limit reached. (HiGHS Status 13: Time limit reached)', 't': 600.016795873642, 'bound': 102.00000000000001}
+  size=138 err=7.6e-15 gamma=0.39492

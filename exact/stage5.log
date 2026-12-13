@@ -1,0 +1,2 @@
+4-subsets C: 60750, ordered pairs (A,B) with |A^B|<=1: 9720, removed by slice filter: 9720, candidates: 0 (0s)
+n=5 size 14: survivors mod p 0, exact 14-rules 0, dependent-with-e 0 (0s)
