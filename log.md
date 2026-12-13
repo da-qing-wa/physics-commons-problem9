@@ -44,3 +44,15 @@
 - anneal.py (BSS-style, random Clifford-gate moves, optional C-orbit mode): m=4 plain r=3 fails in 20k steps x5;
   C-orbit mode (1 free state -> 3 states) finds a rank-3 decomposition at once. Running C-orbit mode m=6 (3 states),
   m=7 (6), m=8 (6): runs/anneal_corbit.log.
+
+### 23:45 — L2 reached
+- Full MILPs (1 h each): n=5 -> 18, n=6 -> 32 (dual bounds 11; weak). YYY (symmetric-pair sites, m=6): 11 in 900 s (weak).
+  C-orbit annealing: m=6 (1 orbit) best residual^2 0.278, m=7 (2 orbits) 0.18, m=8 (2 orbits) 0.30 — no hits.
+- Symmetry-reduced MILP n=5 with permutation (0 1)(2 3) (`cub_sym.py 5 600 p:1,0,3,2,4`, 135 orbit variables):
+  **15-point rule** (time limit hit, bound 11). Points (Z_3^5, exponents of omega):
+  (0,0,0,0,2),(0,0,2,2,2),(0,1,0,1,0),(0,1,1,0,2),(0,2,0,2,1),(1,0,0,1,2),(1,0,1,0,0),(1,1,1,1,0),(1,1,2,2,0),
+  (1,2,2,1,1),(2,0,2,0,1),(2,1,1,2,1),(2,2,0,0,2),(2,2,1,1,0),(2,2,2,2,1).
+  |weights| = 1/9 on the diagonal triple (t,t,t,t,t+2), 1/(9 sqrt3) on the other 12; all slices (5,5,5); no translation
+  symmetry. => 15 stabilizer states on m=10 qubits (products of pair-GHZ states).
+- Official checker on m=10 alone: valid, L2, score 14.1478, chi(F^10) <= 15, gamma = log2(15)/10 = 0.390689 < log2(3)/4.
+- submission/ rebuilt (m=1,2,4,8,10,12) and checked: see check_output.txt.
