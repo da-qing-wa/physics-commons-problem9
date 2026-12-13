@@ -56,3 +56,19 @@
   symmetry. => 15 stabilizer states on m=10 qubits (products of pair-GHZ states).
 - Official checker on m=10 alone: valid, L2, score 14.1478, chi(F^10) <= 15, gamma = log2(15)/10 = 0.390689 < log2(3)/4.
 - submission/ rebuilt (m=1,2,4,8,10,12) and checked: see check_output.txt.
+- Automorphisms of the 15-rule (automorph.py): order 24, S4 on coords 0-3 (odd perms with negation+translation),
+  coord 4 fixed. With generators V4 + twisted 3-cycle "g:0,2,3,1,4|2,2,2,2,2", cub_sym.py has 27 orbits and proves 15
+  optimal within that symmetry class in <1 s.
+- Explicit description (normalised): prefixes R in Z_3^4 = {c*1} u {a a b b along perfect matching M_k with k in {a,b}},
+  matchings M_0={01|23}, M_1={02|13}, M_2={03|12}; last coord x4 = c on constants, a+b-k on patterns.
+  Weights 1/9 (constants) and modulus 1/(9 sqrt3) (patterns).
+- queue2: block-structured groups (twisted A4 per 4-block) for n=6,7,8,9 (runs/queue2.log).
+
+### ~00:30 — L3 reached
+- Sequential runner runseq.sh (xargs mangled the quoted composite generators). queue2 results so far (n=6, block 0-3 with
+  V4 + twisted 3-cycle, coords 4,5 extra): twist translation on all 6 coords -> 27; on coords 0-4 -> **24** (proven
+  optimal in class, 2 s); on coords 0-3 only -> 45.
+- **24-point rule on mu_3^6** (runs/rule24.txt, results/rules.json["12"]): weights 1/(9 sqrt3) on 6 points, 1/27 on 18;
+  slices (8,8,8) on coords 0-4 and (6,9,9) on coord 5. Official checker on m=12 alone: valid, L3, score 28.3333,
+  chi(F^12) <= 24, gamma = log2(24)/12 = 0.382080.
+- submission rebuilt with m=12 -> 24; see check_output.txt.

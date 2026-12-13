@@ -10,7 +10,10 @@ def orbits(pts, gens):
     n = pts.shape[1]; idx = {tuple(p): i for i, p in enumerate(pts)}
     def act(g, p):
         kind, v = g
-        return tuple(p[v[j]] for j in range(n)) if kind == "p" else tuple((p[j] + v[j]) % 3 for j in range(n))
+        if kind == "p": return tuple(p[v[j]] for j in range(n))
+        if kind == "t": return tuple((p[j] + v[j]) % 3 for j in range(n))
+        P, t = v                                     # kind "g": permute then translate
+        return tuple((p[P[j]] + t[j]) % 3 for j in range(n))
     seen = -np.ones(len(pts), dtype=int); orbs = []
     for i in range(len(pts)):
         if seen[i] >= 0: continue
@@ -52,7 +55,10 @@ def run(n, gens, tl=600, M=4.0, kmax=None):
     return ([tuple(int(v) for v in pts[i]) for i in T], err), res, len(orbs)
 
 def parse(g):
-    k, v = g.split(":"); return (k, [int(x) for x in v.split(",")])
+    k, v = g.split(":")
+    if k == "g":
+        P, t = v.split("|"); return (k, ([int(x) for x in P.split(",")], [int(x) for x in t.split(",")]))
+    return (k, [int(x) for x in v.split(",")])
 
 if __name__ == "__main__":
     n, tl = int(sys.argv[1]), float(sys.argv[2])
