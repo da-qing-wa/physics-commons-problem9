@@ -1,0 +1,7 @@
+### cub_sym.py 7 1500 p:1,0,3,2,4,5,6 p:2,3,0,1,4,5,6 "g:0,2,3,1,4,5,6|2,2,2,2,2,0,0" p:0,1,2,3,4,6,5
+### cub_sym.py 7 1500 p:1,0,3,2,4,5,6 p:2,3,0,1,4,5,6 "g:0,2,3,1,4,5,6|2,2,2,2,2,2,2" p:0,1,2,3,5,6,4
+n=7 gens=['p:1,0,3,2,4,5,6', 'p:2,3,0,1,4,5,6', 'g:0,2,3,1,4,5,6|2,2,2,2,2,2,2', 'p:0,1,2,3,5,6,4'] orbits=99: infeasible/none (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)) t=1s
+### cub_sym.py 7 1500 p:1,0,3,2,4,5,6 p:2,3,0,1,4,5,6 "g:0,2,3,1,4,5,6|2,2,2,2,2,2,0" p:0,1,2,3,5,4,6
+### cub_sym.py 7 1500 p:1,0,3,2,4,5,6 p:2,3,0,1,4,5,6 "g:0,2,3,1,4,5,6|2,2,2,2,2,2,2" p:0,1,2,3,4,6,5
+n=7 gens=['p:1,0,3,2,4,5,6', 'p:2,3,0,1,4,5,6', 'g:0,2,3,1,4,5,6|2,2,2,2,2,2,0', 'p:0,1,2,3,5,4,6'] orbits=162: infeasible/none (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)) t=108s
+n=7 gens=['p:1,0,3,2,4,5,6', 'p:2,3,0,1,4,5,6', 'g:0,2,3,1,4,5,6|2,2,2,2,2,2,2', 'p:0,1,2,3,4,6,5'] orbits=162: infeasible/none (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)) t=1034s

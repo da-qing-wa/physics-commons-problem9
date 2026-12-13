@@ -45,7 +45,7 @@
   C-orbit mode (1 free state -> 3 states) finds a rank-3 decomposition at once. Running C-orbit mode m=6 (3 states),
   m=7 (6), m=8 (6): runs/anneal_corbit.log.
 
-### 23:45 — L2 reached
+### 23:31 — L2 reached
 - Full MILPs (1 h each): n=5 -> 18, n=6 -> 32 (dual bounds 11; weak). YYY (symmetric-pair sites, m=6): 11 in 900 s (weak).
   C-orbit annealing: m=6 (1 orbit) best residual^2 0.278, m=7 (2 orbits) 0.18, m=8 (2 orbits) 0.30 — no hits.
 - Symmetry-reduced MILP n=5 with permutation (0 1)(2 3) (`cub_sym.py 5 600 p:1,0,3,2,4`, 135 orbit variables):
@@ -64,7 +64,7 @@
   Weights 1/9 (constants) and modulus 1/(9 sqrt3) (patterns).
 - queue2: block-structured groups (twisted A4 per 4-block) for n=6,7,8,9 (runs/queue2.log).
 
-### ~00:30 — L3 reached
+### 23:35 — L3 reached
 - Sequential runner runseq.sh (xargs mangled the quoted composite generators). queue2 results so far (n=6, block 0-3 with
   V4 + twisted 3-cycle, coords 4,5 extra): twist translation on all 6 coords -> 27; on coords 0-4 -> **24** (proven
   optimal in class, 2 s); on coords 0-3 only -> 45.
@@ -72,6 +72,8 @@
   slices (8,8,8) on coords 0-4 and (6,9,9) on coord 5. Official checker on m=12 alone: valid, L3, score 28.3333,
   chi(F^12) <= 24, gamma = log2(24)/12 = 0.382080.
 - submission rebuilt with m=12 -> 24; see check_output.txt.
+
+## 2026-12-13
 
 ### 00:10 — towards L4
 - Observation: N(2..6) = 3, 6, 9, 15, 24 satisfies N(n) = N(n-1) + N(n-2) from n=4 (Fibonacci-like). If it continued:
@@ -88,3 +90,20 @@
   => L4 at m=14 (<=38) impossible in this class. Twist on all coords: 45 (bound 27).
 - Bug: runseq.sh wraps jobs in `timeout 1700`; the first n=8 runs (tl 3000) were killed silently. Relaunched with tl 1500.
 - q4a/q4b: two-block (4+4, 4+4+1, 4+4+2) twisted-A4 classes for n=8,9,10.
+
+### 00:20–01:05 — L4 attempts at n=7, wrap-up
+- Full extension 24-rule -> n=7 (extend.py, 3000 s): incumbent 56, bound 4. Too large.
+- extend_sym with V4 only: 45 (bound 13, 1500 s). A4: 45 proven.
+- cub_sym n=7, translation (2,2,2,2,2,0,0): with KMAX=40 proven infeasible (1525 s) -> class optimum in 41..45.
+  Subclasses with (56) / (456) / (45): <=40 infeasible.
+- n=6 class scan (13 translation variants on coords 4,5, with/without swap): values 27, 45, 72 only.
+- Two-block n=8/9/10 classes: 174..567, useless.
+- yorbits.py (GHZ pair orbit + one other symmetric-pair C-orbit), n=3: 6, no gain.
+- Checker score_for differs from task.md table (checker 28.33 vs table ~18.9 at gamma=0.38208). Reporting the checker value.
+- Decision: stop. L4 not reached. Best: gamma = log2(24)/12 = 0.382080 (L3).
+
+### 01:25 — framing after contributor's note
+- Contributor relayed (after the rules were found) that the public Physics Commons problem page states Bevins
+  (arXiv:2610.17500) reports chi10 <= 15, chi12 <= 24, chi20 <= 192. Our 15 and 24 coincide -> report and README
+  reframed as an independent reproduction (commits a27142c, d864bf1), L3; no record claim. Pattern 3,6,9,15,24 kept
+  as a conjecture only. Leftover search jobs stopped.

@@ -64,7 +64,9 @@ if __name__ == "__main__":
     n, tl = int(sys.argv[1]), float(sys.argv[2])
     gens = [parse(g) for g in sys.argv[3:]]
     t = time.time()
-    out, res, no = run(n, gens, tl)
+    import os
+    kmax = int(os.environ['KMAX']) if os.environ.get('KMAX') else None
+    out, res, no = run(n, gens, tl, kmax=kmax)
     if out is None:
         print(f"n={n} gens={sys.argv[3:]} orbits={no}: infeasible/none ({res.message}) t={time.time()-t:.0f}s"); sys.exit()
     T, err = out

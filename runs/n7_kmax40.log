@@ -1,0 +1,1 @@
+n=7 gens=['p:1,0,3,2,4,5,6', 'p:2,3,0,1,4,5,6', 'g:0,2,3,1,4,5,6|2,2,2,2,2,0,0'] orbits=243: infeasible/none (The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)) t=1525s
