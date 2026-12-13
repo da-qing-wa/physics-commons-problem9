@@ -72,3 +72,19 @@
   slices (8,8,8) on coords 0-4 and (6,9,9) on coord 5. Official checker on m=12 alone: valid, L3, score 28.3333,
   chi(F^12) <= 24, gamma = log2(24)/12 = 0.382080.
 - submission rebuilt with m=12 -> 24; see check_output.txt.
+
+### 00:10 — towards L4
+- Observation: N(2..6) = 3, 6, 9, 15, 24 satisfies N(n) = N(n-1) + N(n-2) from n=4 (Fibonacci-like). If it continued:
+  39, 63, 102, 165 (63 at m=16 and 165 at m=20 would be L4). Not proven; searching.
+- 24-rule dissection (dissect.py): slices (6,9,9) on coord 5; deleting either 9-slice leaves a valid 15-point 5-coord rule.
+- exact_coeffs.py: checker's exact solver works directly at m=16 (81 states, 6 s) -> exact coefficients for m>12.
+- extend.py / extend_sym.py: "extension MILP": lift a known (n-1)-rule R by a binary choice of last coordinate in {1,2},
+  plus a free slice at 0. Algebra: the slice must equal 1 - (i/sqrt3) sum_r eps_r w_r f_r (eps = +-1), so
+  N(n) <= |R| + min_eps rank(1 - (i/sqrt3) sum eps_r w_r f_r).
+  * 15-rule -> n=6: 15 + 9 = 24 (full MILP 574 s, proven; with A4 symmetry 0 s).
+  * 9-rules -> n=5: 16 or 17 (so the 15-rule is NOT an extension of a 9-rule).
+  * 24-rule -> n=7 with A4 symmetry: 45 (slice 21, proven in class); full extension running.
+- cub_sym n=7, twisted A4 with twist on coords 0-4 (analogue of the 24-rule class): incumbent 45, dual bound 39 (1500 s)
+  => L4 at m=14 (<=38) impossible in this class. Twist on all coords: 45 (bound 27).
+- Bug: runseq.sh wraps jobs in `timeout 1700`; the first n=8 runs (tl 3000) were killed silently. Relaunched with tl 1500.
+- q4a/q4b: two-block (4+4, 4+4+1, 4+4+2) twisted-A4 classes for n=8,9,10.
