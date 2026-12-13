@@ -1,0 +1,15 @@
+== anneal 6 1 1 6000 1 40
+restart 0: final cost 4.927e-01 (best 4.927e-01)
+restart 9: final cost 2.780e-01 (best 2.780e-01)
+restart 19: final cost 2.780e-01 (best 2.780e-01)
+restart 29: final cost 4.927e-01 (best 2.780e-01)
+restart 39: final cost 2.780e-01 (best 2.780e-01)
+== anneal 7 2 1 15000 2 30
+restart 0: final cost 4.746e-01 (best 4.746e-01)
+restart 9: final cost 2.676e-01 (best 2.224e-01)
+restart 19: final cost 4.611e-01 (best 2.149e-01)
+restart 29: final cost 3.218e-01 (best 1.826e-01)
+== anneal 8 2 1 20000 3 20
+restart 0: final cost 5.822e-01 (best 5.822e-01)
+restart 9: final cost 5.371e-01 (best 3.040e-01)
+restart 19: final cost 6.240e-01 (best 3.040e-01)

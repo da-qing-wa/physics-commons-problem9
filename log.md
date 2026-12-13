@@ -25,3 +25,22 @@
 - rules.py: rule T -> states (x)_p (C^{k_p} (x) I)(|00>+i|11>) in ANF.  t_sub_small.py builds m=1 (2 states) and m=4 (3
   states, diagonal rule). Official checker: valid, milestone L1, score 5.0, best exponent 0.396240625.
 - Launched MILP n=5 and n=6 (1 h limit each), logs runs/milp_n5.log, runs/milp_n6.log.
+- sites.py (general product-alphabet MILP): single-qubit product alphabets are weak (m=2:3, m=3:4 not proven);
+  pair-GHZ + single (PS) m=3: 3. t_logical.py: the only 4-qubit stabilizer states inside span{FF,F⊥F⊥}^{(x)2} are the
+  9 products of pair-GHZ states (no entangled "logical" alphabet).
+- compose.py: exact tensor products of decompositions, coefficients in Q(zeta) (block coefficients from the checker's
+  exact solver, re-verified with its verify_exact). Test: m=8 = (m=4)^2, 9 states, exact check passes.
+- cub_sym.py (symmetry-reduced MILP; perms/translations): n=5 with Z5 cyclic, diagonal translation, or both: optimum 18
+  (in-class). n=5 with a single transposition (p:1,0,2,3,4): found a 17-point rule (600 s limit, not proven optimal)
+  -> non-product rules beating N(1)N(4)=N(2)N(3)=18 exist. (17 at m=10 is still > 3^{2.5}=15.6.)
+- Two-coset construction idea: T = K u (u+K), K = rowspace(H) (r x n over GF(3)), works iff no nonzero 0/1 s has
+  (Hs, y.s) in {(0,0),(0,2)}; cost 2*3^r. n=4,r=1 and n=6,r=2 impossible by the lower bound (random search: 0 hits).
+  n=8,r=3 (cost 54 => chi(F^16)<=54, L4) — 2M random samples: 0 hits; annealing running (runs/twocoset_n8.log).
+- Covering construction generalising two-coset: uniform on K=rowspace(H) (r rows) convolved with q two-point measures
+  {0,u_j} (each kills moments with u_j.s == 1): rule of size <= 3^r 2^q iff every nonzero s in {0,1}^n has H s != 0 or
+  some u_j.s == 1. cover_ls.py (annealing) reproduces small cases. cover_exh.py (exhaustive, r<=1): n=6, (r,q)=(1,3)
+  (cost 24, would be L3) is IMPOSSIBLE (all 16 row types). Two-coset n=8 r=3 annealer stuck at 1 violation (stopped).
+- Full MILP n=5, n=6 still running at this point; queue1 (n=6 perm-symmetric MILPs, PPSSS m=7, PPPPPS m=11) queued.
+- anneal.py (BSS-style, random Clifford-gate moves, optional C-orbit mode): m=4 plain r=3 fails in 20k steps x5;
+  C-orbit mode (1 free state -> 3 states) finds a rank-3 decomposition at once. Running C-orbit mode m=6 (3 states),
+  m=7 (6), m=8 (6): runs/anneal_corbit.log.

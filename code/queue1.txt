@@ -1,0 +1,9 @@
+cub_sym.py 6 1500 p:1,0,2,3,4,5
+cub_sym.py 6 1500 p:1,0,3,2,4,5
+cub_sym.py 6 1500 p:1,0,3,2,5,4
+cub_sym.py 6 1500 p:1,2,0,3,4,5
+cub_sym.py 6 1500 p:1,2,0,4,5,3
+cub_sym.py 6 1500 p:1,0,3,2,5,4 p:2,3,0,1,4,5
+sites.py PPSSS 1500
+sites.py PPPPPS 1500
+cub_sym.py 5 1500 p:1,0,2,3,4
